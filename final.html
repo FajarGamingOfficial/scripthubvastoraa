@@ -11,7 +11,7 @@
   <div class="container">
     <h1>SCRIPT READY!</h1>
     <div class="script-box" style="background: rgba(0,0,0,0.5); padding: 15px; border-radius: 10px; border: 1px dashed #00ffcc;">
-        <textarea id="scriptText" readonly style="width: 100%; height: 80px; background: #111; color: #00ffcc; border: none; padding: 10px; font-family: monospace; resize: none; margin-bottom: 10px;">loadstring(game:HttpGet("https://raw.githubusercontent.com/Vaistoraa/Script/main/loader.lua"))()</textarea>
+        <textarea id="scriptText" readonly style="width: 100%; height: 80px; background: #111; color: #00ffcc; border: none; padding: 10px; font-family: monospace; resize: none; margin-bottom: 10px;">loadstring(game:HttpGetAsync(("https://raw.githubusercontent.com/z4gs/scripts/master/Ro-Ghoul%20Auto%20Farm.lua")))()</textarea>
         <button onclick="copyScript()" id="copyBtn" class="btn" style="background: #ffcc00; color: black; box-shadow: none; width: 100%;">COPY SCRIPT</button>
     </div>
     <a href="index.html" style="color: #888; text-decoration: none; display: block; margin-top: 20px; font-size: 0.8rem;">Kembali ke Home</a>
@@ -35,4 +35,5 @@
   </script>
   <script src="script.js"></script>
 </body>
+
 </html>
